@@ -4,11 +4,18 @@
   "title": "TeleFast Telegram Analytics",
   "description": "Remote MCP for analytics, ad due diligence, fake-sub risk & ban radars across 1.4M+ TG channels.",
   "websiteUrl": "https://telefast.org/mcp?lang=en",
+  "icons": [
+    {
+      "src": "https://telefast.org/static/telefast-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/songjian/telefast-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
