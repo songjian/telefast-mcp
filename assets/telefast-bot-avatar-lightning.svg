@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#1c2447"/>
+      <stop offset="55%" stop-color="#0f162d"/>
+      <stop offset="100%" stop-color="#0b1020"/>
+    </radialGradient>
+    <linearGradient id="brandGrad" x1="25%" y1="15%" x2="78%" y2="88%">
+      <stop offset="0%" stop-color="#7c6cff"/>
+      <stop offset="50%" stop-color="#4e9af8"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6d5efc" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.20"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bgGlow)"/>
+  <circle cx="512" cy="512" r="356" fill="none" stroke="url(#ringGrad)" stroke-width="6" stroke-dasharray="140 52"/>
+  <circle cx="512" cy="512" r="286" fill="none" stroke="url(#ringGrad)" stroke-width="4" stroke-opacity="0.65"/>
+  <path d="M568 206 L316 554 H488 L452 818 L708 470 H536 L568 206 Z" fill="url(#brandGrad)"/>
+</svg>
